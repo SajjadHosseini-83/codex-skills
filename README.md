@@ -6,12 +6,10 @@ Personal skills for Codex (web and CLI). Each folder in `skills/` has a `SKILL.m
 
 Settings → Environments → (each environment):
 
-1. **Secrets**: add `GH_TOKEN`, a GitHub fine-grained token with read-only *Contents* access to this repo.
-2. **Setup script**:
+**Setup script**:
 
 ```bash
-git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/SajjadHosseini-83/codex-skills.git" /tmp/codex-skills
-bash /tmp/codex-skills/install.sh
+git clone --depth 1 https://github.com/SajjadHosseini-83/codex-skills.git /tmp/codex-skills && bash /tmp/codex-skills/install.sh
 ```
 
 Use `WITH_TOOLS=1 bash /tmp/codex-skills/install.sh` to also install ffmpeg, yt-dlp and whisper.
